@@ -19,5 +19,6 @@ assignees: ''
  ```gherkin
  Given [some context]
  When [certain action is taken]
+ And [(optional) aditional context]
  Then [the outcome of action is observed]
  ```
